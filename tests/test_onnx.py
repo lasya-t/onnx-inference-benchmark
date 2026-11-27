@@ -48,4 +48,4 @@ def test_benchmarks_report_numbers(split, logreg):
 
 def test_timestamps_survive_conversion():
     t = epoch_seconds_check(n=4_000)
-    assert (t.decisions_flipped_at_0_5 if "decisions_flipped_at_0_5" in t else t["decisions_flipped_at_0.5"]).sum() == 0
+    assert t["decisions_flipped_at_0.5"].sum() == 0
